@@ -1,7 +1,6 @@
 # Ciao, sono Giuseppe 👋
 
-**Data Analyst** con un piede sempre più deciso nell'**AI applicata al business**. Trasformo dati grezzi in dashboard, modelli e analisi che guidano decisioni concrete, dalle vendite alla finanza fino alle operations, e uso LLM e strumenti di automazione per rendere quei processi più rapidi e scalabili. Il mio obiettivo è crescere verso il ruolo di **Data Scientist / AI Specialist**.
-
+**Data Scientist** con un piede sempre più deciso nell'**AI applicata al business**. Trasformo dati grezzi in dashboard, modelli e analisi che guidano decisioni concrete, dalle vendite alla finanza fino alle operations, e uso LLM e strumenti di automazione per rendere quei processi più rapidi e scalabili.
 📍 Italia
 ---
 
