@@ -54,6 +54,12 @@
 
 ## Progetti in evidenza
 
+### [Agente AI ibrido per un ufficio sinistri assicurativo](https://github.com/GiuseppeB-portfolio/agente-ibrido-sinistri)
+Da un'unica chat risponde sulle regole di polizza, citando il paragrafo del manuale, e sui dati di 28.200 sinistri sintetici, calcolando KPI e grafici. Il modello sceglie da solo lo strumento; il codice che genera gira in un container Docker senza rete. Oltre 200 test automatici e **16 risposte corrette su 16** nelle prove finali, dopo le correzioni.  
+**Perché l'ho creato:** chi gestisce sinistri cerca le regole nei documenti e i numeri nei dati, e spesso la risposta richiede entrambi.
+
+`Claude` · `RAG` · `ChromaDB` · `Node.js` · `React` · `FastAPI` · `Docker`
+
 ### [Marketing Mix Modeling su Databricks](https://github.com/GiuseppeB-portfolio/marketing-mix-model-databricks)
 Modello che stima il contributo di ogni canale media (TV, digital, social, search) alle vendite, tenendo conto di adstock e saturazione, con un optimizer che riassegna il budget tra i canali. A parità di spesa, la riallocazione suggerita porta un **uplift stimato del 16,6%** sulle vendite incrementali (R² 0,895).  
 **Perché l'ho creato:** per affrontare con un modello vero la domanda che ogni marketing manager si pone, cioè dove spostare il prossimo euro di budget.
@@ -100,7 +106,7 @@ Report interattivo su due anni di vendite con schema a stella, misure DAX su mar
 
 ## Cosa sto facendo ora
 
-🎓 Frequento il **Master Universitario di I livello in AI e Agenti AI per il Business** (Università Marconi · start2impact, 60 CFU)  
+🎓 Ho completato il percorso del **Master Universitario di I livello in AI e Agenti AI per il Business** (Università Marconi · start2impact, 60 CFU), in attesa della discussione finale  
 🤖 Progetto agenti AI e automazioni con n8n e Make per integrare gli LLM nei processi aziendali  
 🔒 Sviluppo **velo** verso una prima release stabile  
 📂 Pubblico progressivamente su questo profilo i progetti del percorso
